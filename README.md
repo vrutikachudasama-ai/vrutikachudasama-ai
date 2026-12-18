@@ -1,39 +1,49 @@
-# Hi, I'm Vrutika 👋
+# Hey, I'm Vrutika! 👋
 
-I'm a Computer Science diploma student from Mumbai, currently learning programming, data structures and web development.
+Computer Science diploma student from Mumbai, interested in exploring technology, building things and learning how they work.
 
-### About me
+### A little about me
 
-- 💻 Currently learning **C, Java, HTML, CSS and JavaScript**
-- 🌱 Exploring **Data Structures, OOP and Web Development**
-- 🚀 I enjoy building projects and experimenting with new ideas
-- 📚 Currently focused on improving my programming and problem-solving skills
+- Currently learning **C, Java, Python and Web Development**
+- Exploring **Data Structures, OOP and Database Management**
+- Enjoy turning ideas into small projects and learning through hands-on experience.
+- Always curious to explore something new.
 
-### Tech I'm learning
+### Tech Stack
 
-**Languages:** C • Java • JavaScript
+**Languages:** C · Java · Python · JavaScript
 
-**Web:** HTML • CSS
+**Web:** HTML · CSS
 
-**Tools:** Git • GitHub • VS Code
+**Databases:** SQLite
+
+**Libraries & Frameworks:** Pandas · Streamlit
+
+**Tools:** Git · GitHub · VS Code
 
 ### Projects
 
-🌍 **Wanderlust** — A travel website with features for exploring destinations, planning trips and managing travel information.
+📊 **[DataLens](https://github.com/vrutikachudasama-ai/datalens-csv-analyzer)**  
+A CSV Data Analysis and Quality Checker built with Python, Pandas, SQLite and Streamlit. Helps identify missing values, duplicate records and other data quality issues through an interactive dashboard.
 
-🌙 **Moonveil** — A skincare website built using HTML and CSS.
+🌍 **Wanderlust**  
+A travel website for exploring destinations, planning trips and managing travel information.
 
-📊 **Algorithm Visualizer** — A JavaScript project that visually demonstrates sorting algorithms.
+🌙 **Moonveil**  
+A skincare website built using HTML and CSS.
 
-🎓 **Student Record Management System** — A console-based student record management system built using C.
+📊 **Algorithm Visualizer**  
+A JavaScript project that visually demonstrates sorting algorithms.
 
-✈️ **Flight Reservation System** — A console-based flight booking system built using Java and object-oriented programming concepts.
+🎓 **Student Record Management System**  
+A console-based application built using C.
 
-More projects coming as I learn and build more.
+✈️ **Flight Reservation System**  
+A console-based flight booking application developed using Java and OOP concepts.
 
 ### Currently
 
-Learning → Building → Breaking things → Fixing them → Learning again 😭
+Learning new things, building projects and figuring things out one step at a time.
 
 ---
 
